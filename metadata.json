@@ -1,0 +1,6 @@
+{
+  "name": "Random Number Generator",
+  "description": "A elegant and highly customizable random number generator supporting custom ranges, duplicate controls, list shuffling, dice rolls, coin flips, and detailed generation history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
